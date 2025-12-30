@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background: #00695c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar li {
+    margin-left: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #80cbc4;
+}
+
+
+.page {
+    display: flex;
+    margin-top: 70px;
+    min-height: 100vh;
+}
+
+
+.sidebar {
+    width: 30%;
+    background: #004d40;
+    color: white;
+    padding: 40px;
+    position: sticky;
+    top: 70px;
+    height: calc(100vh - 70px);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    margin-bottom: 10px;
+    margin-top: 30px;
+    font-size: 20px;
+    color: #80cbc4;
+}
+
+.sidebar p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.sidebar .langues li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.sidebar a {
+    color: #80cbc4;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+
+.content {
+    width: 70%;
+    padding: 50px;
+}
+
+section {
+    margin-bottom: 80px;
+}
+
+section h1 {
+    color: #00695c;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+section h2 {
+    color: #00695c;
+    font-size: 22px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #00695c;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card span {
+    font-size: 13px;
+    color: gray;
+}
+
+.card p {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.card ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.card li {
+    margin-bottom: 5px;
+}
+
+
+.skills span {
+    display: inline-block;
+    background: #00695c;
+    color: white;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.skills span:hover {
+    background: #80cbc4;
+}
+
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+section p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
